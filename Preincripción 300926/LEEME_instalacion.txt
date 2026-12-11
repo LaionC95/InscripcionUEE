@@ -1,0 +1,13 @@
+CAMBIOS V3 - PRE-INSCRIPCION (reunion institucional)
+
+ORDEN DE INSTALACION
+1. Ejecutar sql/preinscripcion_cambios_v3.sql (solo agrega 5 columnas; puede ejecutarse dos veces).
+2. Copiar los 10 archivos PHP a la carpeta del sistema (academico_preinscripciones.php es nuevo).
+3. En academico_dashboard.php agregar al menu, junto a "Asignar Calificaciones":
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="academico_preinscripciones.php">Preinscripciones</a>
+                    </li>
+
+IMPORTANTE: registrar_inscripcion.php NO se modifica, pero debe seguir en la misma carpeta:
+la pantalla de Academico lee de ese archivo la contrasena y los cursos de Moodle, para no duplicarlos.
